@@ -20,7 +20,7 @@ jobs:
     timeout-minutes: 360
     env:
       EDL_TOKEN: ${{ secrets.EDL_TOKEN }}
-      GITHUB_REPO: MUSA-ANN1/DancingWithTheSARs
+      GITHUB_REPO: MUSA-ANN1/DancingWithTheSARss
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       OUT_DIR: ${{ github.workspace }}/out
       TMP_DIR: ${{ github.workspace }}/nisar-tmp
